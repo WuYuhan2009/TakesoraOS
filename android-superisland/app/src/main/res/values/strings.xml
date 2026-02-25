@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Takesora SuperIsland</string>
+    <string name="accessibility_description">捕获屏幕文字并识别取餐码、核销码、快递码，然后推送到超级岛/实况通知。</string>
+    <string name="channel_name">实况通知</string>
+    <string name="channel_desc">用于持续显示已识别的高价值信息</string>
+</resources>
